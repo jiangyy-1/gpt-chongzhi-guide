@@ -1,6 +1,6 @@
 # GPT充值 / GPT代充指南 2026：国内开通 ChatGPT Plus、Pro 与 Gemini、Grok 会员（支付宝微信可用）
 
-> **GPT充值 / GPT代充** 国内怎么弄？ChatGPT Plus、Pro 官网只认境外卡，支付宝微信付不了，这份手册讲清国内充值的四种付款路径、真实成本、Pro 5X 与 20X 怎么选、代充平台怎么挑。另附 Google Gemini（AI Pro / Ultra）、Grok（SuperGrok / Heavy）、Claude（Pro / Max）的开通方式。
+> **GPT充值 / GPT代充** 国内怎么弄？ChatGPT Plus、Pro 官网只认境外卡，支付宝微信付不了，这份手册讲清国内充值的四种付款路径、真实成本、Pro 10X 与 20X 怎么选、代充平台怎么挑。另附 Google Gemini（AI Pro / Ultra）、Grok（SuperGrok / Heavy）、Claude（Pro / Max）的开通方式。
 >
 > 📌 最近核对：2026-11-26。持续更新中，欢迎 Star / Watch 获取更新。
 
@@ -54,13 +54,13 @@
 
 ## GPTPro 代充 / GPTPro 充值
 
-Pro 档（5X / 20X）的开通和 Plus 不同：除账号邮箱外还涉及一次性的账号授权步骤，档位怎么选、哪一步安全、哪一步有坑，单独整理了专页：
+Pro 档（10X / 20X）的开通和 Plus 不同：除账号邮箱外还涉及一次性的账号授权步骤，档位怎么选、哪一步安全、哪一步有坑，单独整理了专页：
 
-- [GPTPro充值](https://gptpro5x.com/) —— Pro 5X/20X 实时人民币价格与下单
+- [GPTPro充值](https://gptpro5x.com/) —— Pro 10X/20X 实时人民币价格与下单
 - [GPTPro代充完整指南](https://gptpro5x.com/gptpro-daichong) —— 档位对比、四步流程、账号授权的权限边界与撤销方法
 - [GPTPro代充避坑教程](https://gptpro20x.com/blog/gptpro-chongzhi/) —— 平台怎么筛、验证到账、售后细节
 
-一句话结论：Pro 5X 和 20X 功能完全一样只差额度倍数，从 Plus 升上来先充 5X，撞顶再换 20X。
+一句话结论：Pro 10X 和 20X 功能完全一样只差额度倍数，从 Plus 升上来先充 10X，撞顶再换 20X。
 
 ## 各平台会员档位速查（2026）
 
@@ -70,7 +70,7 @@ Pro 档（5X / 20X）的开通和 Plus 不同：除账号邮箱外还涉及一�
 |---|---|---|
 | GO | GPT-5.6 标准模型，额度高于免费版 | 轻度用户 |
 | Plus | 全系模型 + 深度研究 + 高级语音 | 大多数人的主力档 |
-| Pro 5× / 20× | Plus 的 5/20 倍额度 + Pro 推理 | 重度用户 / 开发者 |
+| Pro 10× / 20× | Plus 的 10/20 倍额度 + Pro 推理 | 重度用户 / 开发者 |
 | Team | 团队工作区、数据不参与训练 | 2 人以上团队 |
 
 ### Gemini
